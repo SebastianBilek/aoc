@@ -19,7 +19,7 @@ partial def parseLines (stream : IO.FS.Handle) (result : Std.HashMap Int Int) : 
       | none =>
         parseLines stream (result.insert parsed 1)
 
-partial def topThree (input : Std.HashMap Int Int) : Array (Int × Int) :=
+def topThree (input : Std.HashMap Int Int) : Array (Int × Int) :=
   let inputList := input.toList
   let rec helper : List (Int × Int) -> Array (Int × Int) -> Array (Int × Int)
     | [], soFar => soFar
@@ -34,7 +34,7 @@ partial def topThree (input : Std.HashMap Int Int) : Array (Int × Int) :=
   (helper inputList #[inputList[0]!, inputList[1]!, inputList[2]!])
 
 def main : IO UInt32 := do
-  let handle ← IO.FS.Handle.mk "1.in" IO.FS.Mode.read
+  let handle ← IO.FS.Handle.mk "2026/1.in" IO.FS.Mode.read
 
   let freq : Std.HashMap Int Int := Std.HashMap.emptyWithCapacity 1000
 
