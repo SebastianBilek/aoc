@@ -1,5 +1,5 @@
-I give up fp is cooked :sob:
-- at least for competitive programming.
+I give up functional programming is hard :sob:
+- at least for competitive programming problems.
 
 No AI was used
 
