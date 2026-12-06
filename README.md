@@ -1,3 +1,5 @@
+I think my solutions aren't very good, but also these problems are not getting any easier...
+
 I give up functional programming is hard :sob:
 - at least for competitive programming problems.
 

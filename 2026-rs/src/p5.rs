@@ -1,15 +1,13 @@
-use std::{collections::HashSet, fmt::Octal, thread::sleep, time::Duration};
+use std::{collections::HashSet};
 
 
-const INPUT: &str = "[*8] [8] [oct] [/2] [*9] [1->9] [0->9] [bksp] [2]";
-
-const NUM: usize = 9;
+const _INPUT: &str = "[*8] [8] [oct] [/2] [*9] [1->9] [0->9] [bksp] [2]";
 
 fn sub_from_to(i: char, x: char, y: char) -> char {
     if i == x {
         return y;
     }
-    return i;
+    i
 }
 
 

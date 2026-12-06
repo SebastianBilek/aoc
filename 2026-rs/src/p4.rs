@@ -65,10 +65,8 @@ pub fn run() {
     let solution: usize = input.iter().map(min_pattern).sum();
 
     println!("p4a: {:?}", solution);
-    let mut everything: String = String::from(INPUT);
-    let solution: Vec<u8> = unsafe {
-        everything.as_bytes().iter().filter(|x| **x as char != '\n').copied().collect()
-    };
+    let everything: String = String::from(INPUT);
+    let solution: Vec<u8> = everything.as_bytes().iter().filter(|x| **x as char != '\n').copied().collect();
 
     let solution: String = String::from_utf8(solution).unwrap();
 
