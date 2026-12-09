@@ -1,4 +1,4 @@
-use std::{cmp::max, collections::{HashMap, HashSet, VecDeque}, thread::sleep, time::Duration};
+use std::{cmp::max, collections::{HashMap, HashSet, VecDeque}, };
 
 const INPUT: &str = include_str!("./6.in");
 
